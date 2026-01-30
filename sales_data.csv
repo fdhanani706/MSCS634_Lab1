@@ -1,0 +1,9 @@
+OrderID,Product,Category,Quantity,Price,Sales,Region
+1001,Laptop,Electronics,2,800,1600,West
+1002,Headphones,Electronics,5,50,250,East
+1003,Chair,Furniture,3,120,360,South
+1004,Desk,Furniture,2,300,600,West
+1005,Smartphone,Electronics,4,600,2400,North
+1006,Tablet,Electronics,3,400,1200,East
+1007,Bookshelf,Furniture,1,200,200,South
+1008,Monitor,Electronics,2,250,500,West
